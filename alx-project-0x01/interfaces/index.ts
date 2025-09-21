@@ -79,5 +79,5 @@ export interface UserProp {
 
 export interface UserModalProps {
     onClose: () => void;
-    onSubmit: (post: UserProp) => void;
+    onSubmit: (post: UserProps) => void;
 }
